@@ -10,7 +10,7 @@ python3 -m venv /path/to/new/virtual/environment
 ```
 
 2. Activate the virtual environment
-```python
+```bash
 # macOS/Linux
 . venv/bin/activate
 
