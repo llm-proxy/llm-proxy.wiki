@@ -21,4 +21,4 @@ python3 -m venv /path/to/new/virtual/environment
 pip install -e .
 ```
 
-## Windows (powershell)
+## Windows (PowerShell)
