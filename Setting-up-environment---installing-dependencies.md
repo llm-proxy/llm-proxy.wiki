@@ -12,12 +12,20 @@ python3 -m venv /path/to/new/virtual/environment
 2. Activate the virtual environment
 ```bash
 # macOS/Linux
-. venv/bin/activate
+. <path-to-venv>/bin/activate
 
 # Windows (PowerShell) 
+<path-to-venv>\Scripts\Activate.ps1
+
+# Windows (cmd.exe)
+<path-to-venv>\Scripts\Activate.bat
+
 ```
 
 3. Install dependinces (may change in future) 
 ```
 pip install -e .
 ```
+
+
+Reference: https://docs.python.org/3/library/venv.html
