@@ -10,15 +10,14 @@ python3 -m venv /path/to/new/virtual/environment
 ```
 
 2. Activate the virtual environment
-```
-// macOS/Linux
+```python
+# macOS/Linux
 . venv/bin/activate
 
+# Windows (PowerShell) 
 ```
 
 3. Install dependinces (may change in future) 
 ```
 pip install -e .
 ```
-
-## Windows (PowerShell)
