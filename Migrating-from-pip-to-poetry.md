@@ -29,6 +29,7 @@ poetry shell
 6. (Optional) Adding/Removing new packages
 ```
 poetry add <packagename>
+poetry add -D <packagename> # For dev dependencies
 poetry remove <packagename>
 ```
 7. Deactivating venv
