@@ -1,3 +1,4 @@
+NOTE PLEASE REFER TO THE NEW SETUP WIKI WITH POETRY
 # Setting up environment
 
 ## Perquisites
