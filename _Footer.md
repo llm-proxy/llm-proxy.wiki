@@ -1,2 +1,1 @@
-Table of Contents:
-- https://github.com/laxitshahi/llm-proxy/wiki/Setting-up-environment---installing-dependencies
+You can find all of the internal documentation for the LLM proxy here.
