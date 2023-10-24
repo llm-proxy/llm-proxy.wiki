@@ -1,14 +1,14 @@
 # Setup
 How to setup Logger:
 1. Import pre-configured logger
-'''python
+```python
 from llmproxy.utils.log import logger
-'''
+```
 2. Custom Name logger
-'''python
+```python
 from llmproxy.utils import log
 logger = log.getLogger("name_of_logger_instance")
-'''
+```
 
 
 
