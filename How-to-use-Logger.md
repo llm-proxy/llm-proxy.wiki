@@ -4,7 +4,7 @@ How to setup Logger:
 ```python
 from llmproxy.utils.log import logger
 ```
-2. Custom Name logger
+2. Setup Custom Name logger
 ```python
 from llmproxy.utils import log
 logger = log.getLogger("name_of_logger_instance")
