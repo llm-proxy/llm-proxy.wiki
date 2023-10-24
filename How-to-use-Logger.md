@@ -18,7 +18,6 @@ How to use Logger:
 logger.<logging-level>("message")
 Example: logger.error(e.args[0])
 ```
-
-
+- Note: There are other ways to use the logger, but avoid doing so to keep the codebase consistent
 
 Reference: https://docs.python.org/3/howto/logging.html
