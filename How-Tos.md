@@ -1,4 +1,4 @@
-# Intro
+# Poetry
 Our codebase will be using poetry to manage dependencies. You may be asking:
 
 Why poetry?
