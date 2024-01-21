@@ -1,7 +1,7 @@
 # General
 Versioning software is a crucial aspect of software development that helps track changes, manage releases, and communicate with users and other developers. There are several widely used versioning schemes, and the choice often depends on the project's specific needs and conventions. For this project, we will use the most widely used versioning scheme, Semantic Versioning.
 
-## Semantic Versioning (SemVer):
+## Semantic Versioning (SemVer)
 Semantic Versioning is a widely adopted versioning scheme that uses a three-part version number, such as MAJOR.MINOR.PATCH. Ex: 2.3.1
     * Increment the MAJOR version for incompatible API changes.
     * Increment the MINOR version for backward-compatible features.
@@ -10,7 +10,7 @@ Semantic Versioning is a widely adopted versioning scheme that uses a three-part
 # Software Versioning on GitHub
 In GitHub, versioning is closely tied to using Git, a distributed version control system. Here are the key aspects of versioning software using GitHub:
 
-## Git Tags:
+## Git Tags
 Git allows you to tag specific points in your commit history as important. These are called "tags" and are often used for versioning.
 
 To create a tag in Git, you can use the following command:
@@ -20,7 +20,7 @@ git tag -a v1.0.0 -m "Version 1.0.0"
 
 This creates an annotated tag named "v1.0.0" with a message.
 
-## Releases on GitHub:
+## Releases on GitHub
 GitHub provides a Releases feature that allows you to package software releases and associate them with Git tags.
 
 To create a release on GitHub:
@@ -31,18 +31,18 @@ To create a release on GitHub:
 - Provide a title, description, and any other necessary information.
 - Publish the release.
 
-## Semantic Versioning (SemVer):
+## Semantic Versioning (SemVer)
     * Since we are following Semantic Versioning, you can create Git tags with version numbers like "v1.0.0" and use GitHub Releases to document each release.
     * GitHub provides a space for release notes and assets (such as binaries or installers) to be attached to each release.
 
-## Release Notes:
+## Release Notes
     * When creating a release on GitHub, it's a good practice to include release notes. This helps users and contributors understand what changes have been made in the release.
     * Mention any breaking changes, new features, or bug fixes in the release notes.
 
-## Branching:
+## Branching
     * You must have a stable branch (e.g., main or master) where the latest stable version is located, and feature branches for ongoing development. For our project, the branch named ‘Main’ is where you can find the latest stable version.
 
-## GitHub Actions:
+## GitHub Actions
     * You can use GitHub Actions to automate the release process. For example, you can set up workflows to automatically create releases and update version numbers based on specific triggers, such as merged pull requests to the main branch.
 
 # General Step-by-Step Guide
