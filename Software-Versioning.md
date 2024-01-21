@@ -2,9 +2,9 @@ Versioning software is a crucial aspect of software development that helps track
 
 ## Semantic Versioning (SemVer)
 Semantic Versioning is a widely adopted versioning scheme that uses a three-part version number, such as MAJOR.MINOR.PATCH. Ex: 2.3.1
-    * Increment the MAJOR version for incompatible API changes.
-    * Increment the MINOR version for backward-compatible features.
-    * Increment the PATCH version for backward-compatible bug fixes.
+- Increment the MAJOR version for incompatible API changes.
+- Increment the MINOR version for backward-compatible features.
+- Increment the PATCH version for backward-compatible bug fixes.
 
 # Software Versioning on GitHub
 In GitHub, versioning is closely tied to using Git, a distributed version control system. Here are the key aspects of versioning software using GitHub:
