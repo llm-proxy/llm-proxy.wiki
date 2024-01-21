@@ -79,4 +79,4 @@ Replace <commit-hash> with the actual commit hash.
 git push origin <tag-name>
 ```
 
-Replace <tag-name> with the name of your tag. For example, if your tag is named "v1.0.0," you would use git push origin v1.0.0.
+Replace `<tag-name>` with the name of your tag. For example, if your tag is named "v1.0.0," you would use git push origin v1.0.0.
