@@ -1,13 +1,7 @@
 Versioning software is a crucial aspect of software development that helps track changes, manage releases, and communicate with users and other developers. There are several widely used versioning schemes, and the choice often depends on the project's specific needs and conventions. For this project, we will use the most widely used versioning scheme, Semantic Versioning.
 
-## Semantic Versioning (SemVer)
-Semantic Versioning is a widely adopted versioning scheme that uses a three-part version number, such as MAJOR.MINOR.PATCH. Ex: 2.3.1
-- Increment the MAJOR version for incompatible API changes.
-- Increment the MINOR version for backward-compatible features.
-- Increment the PATCH version for backward-compatible bug fixes.
-
 # Software Versioning on GitHub
-In GitHub, versioning is closely tied to using Git, a distributed version control system. Here are the key aspects of versioning software using GitHub:
+In GitHub, versioning is closely tied to using Git, a distributed version control system. Here are the key aspects of versioning software using GitHub.
 
 ## Git Tags
 Git allows you to tag specific points in your commit history as important. These are called "tags" and are often used for versioning.
@@ -31,7 +25,12 @@ To create a release on GitHub:
 - Publish the release.
 
 ## Semantic Versioning (SemVer)
-Since we are following Semantic Versioning, you can create Git tags with version numbers like "v1.0.0" and use GitHub Releases to document each release.
+Semantic Versioning is a versioning scheme that uses a three-part version number, such as MAJOR.MINOR.PATCH. Ex: 2.3.1
+- Increment the MAJOR version for incompatible API changes.
+- Increment the MINOR version for backward-compatible features.
+- Increment the PATCH version for backward-compatible bug fixes.
+
+Since we are following SemVer, you can create Git tags with version numbers like "v1.0.0" and use GitHub Releases to document each release.
 
 GitHub provides a space for release notes and assets (such as binaries or installers) to be attached to each release.
 
