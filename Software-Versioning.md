@@ -13,7 +13,7 @@ In GitHub, versioning is closely tied to using Git, a distributed version contro
 Git allows you to tag specific points in your commit history as important. These are called "tags" and are often used for versioning.
 
 To create a tag in Git, you can use the following command:
-```
+```bash
 git tag -a v1.0.0 -m "Version 1.0.0"
 ```
 
