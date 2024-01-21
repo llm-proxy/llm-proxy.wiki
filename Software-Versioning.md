@@ -1,4 +1,6 @@
-Versioning software is a crucial aspect of software development that helps track changes, manage releases, and communicate with users and other developers. There are several widely used versioning schemes, and the choice often depends on the project's specific needs and conventions. For this project, we will use the most widely used versioning scheme, Semantic Versioning.
+Versioning software is a crucial aspect of software development that helps track changes, manage releases, and communicate with users and other developers. There are several widely used versioning schemes, and the choice often depends on the project's specific needs and conventions.
+
+For this project, we will use the most widely used versioning scheme, Semantic Versioning.
 
 # Software Versioning on GitHub
 In GitHub, versioning is closely tied to using Git, a distributed version control system. Here are the key aspects of versioning software using GitHub.
