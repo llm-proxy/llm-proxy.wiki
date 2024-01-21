@@ -18,7 +18,7 @@ To create a tag in Git, you can use the following command:
 git tag -a v1.0.0 -m "Version 1.0.0"
 ```
 
-This creates an annotated tag named "v1.0.0" with a message.
+Replace <tag-name> with the name of your tag. For example, if your tag is named "v1.0.0," you would use git push origin v1.0.0.
 
 ## Releases on GitHub
 GitHub provides a Releases feature that allows you to package software releases and associate them with Git tags.
