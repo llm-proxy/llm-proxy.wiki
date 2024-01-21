@@ -31,7 +31,7 @@ To create a release on GitHub:
 - Publish the release.
 
 ## Semantic Versioning (SemVer)
-    * Since we are following Semantic Versioning, you can create Git tags with version numbers like "v1.0.0" and use GitHub Releases to document each release.
+Since we are following Semantic Versioning, you can create Git tags with version numbers like "v1.0.0" and use GitHub Releases to document each release.
     * GitHub provides a space for release notes and assets (such as binaries or installers) to be attached to each release.
 
 ## Release Notes
