@@ -53,7 +53,7 @@ Here are the general steps you might follow:
 1. Ensure you are on the branch where you want to tag a specific commit.
     * If you are working with a versioned release (e.g., v1.0.0), it's common to have a stable branch (like main, master, or release branch) where you merge all the changes for a particular release.
     * Before creating a tag, you should be on this stable branch. You can switch to the branch using:
-```
+```bash
 git checkout main
 ```
 
@@ -67,7 +67,7 @@ Please note: the stable branch for this repository is `main`
 
 4. Create the tag.
     * Once you are on the correct branch and have identified the commit, use the git tag command:
-```
+```bash
 git tag -a <tag-name> -m "Version 1.0.0" <commit-hash>
 ```
 
@@ -76,7 +76,7 @@ Replace <commit-hash> with the actual commit hash.
 
 5. Push the tag to the remote repository (if needed).
     * If you want to share the tag with others, you'll need to push it to the remote repository:
-```
+```bash
 git push origin <tag-name>
 ```
 
