@@ -50,8 +50,8 @@ When you want to create a tag using the git tag command, it's generally a good p
 
 Here are the general steps you might follow:
 1. **Ensure you are on the branch where you want to tag a specific commit.**
-    * If you are working with a versioned release (e.g., v1.0.0), it's common to have a stable branch (like main, master, or release branch) where you merge all the changes for a particular release.
-    * Before creating a tag, you should be on this stable branch. You can switch to the branch using:
+- If you are working with a versioned release (e.g., v1.0.0), it's common to have a stable branch (like main, master, or release branch) where you merge all the changes for a particular release.
+- Before creating a tag, you should be on this stable branch. You can switch to the branch using:
 ```bash
 git checkout main
 ```
@@ -59,13 +59,13 @@ git checkout main
 Please note: the stable branch for this repository is `main`
 
 2. **Ensure the code is in a stable state.**
-    * Before you create a tag, please make sure that the code is in a state that you want to release. All the features, bug fixes, and changes for the specific release should be included in the branch.
+- Before you create a tag, please make sure that the code is in a state that you want to release. All the features, bug fixes, and changes for the specific release should be included in the branch.
 
 3. **Identify the commit you want to tag.**
-    * Use git log or other Git commands to find the commit hash of the version you want to tag.
+- Use git log or other Git commands to find the commit hash of the version you want to tag.
 
 4. **Create the tag.**
-    * Once you are on the correct branch and have identified the commit, use the git tag command:
+- Once you are on the correct branch and have identified the commit, use the git tag command:
 ```bash
 git tag -a <tag-name> -m "Version 1.0.0" <commit-hash>
 ```
@@ -74,7 +74,7 @@ Replace `<tag-name>` with the name of your tag. For example, if your tag is name
 Replace <commit-hash> with the actual commit hash.
 
 5. **Push the tag to the remote repository (if needed).**
-    * If you want to share the tag with others, you'll need to push it to the remote repository:
+- If you want to share the tag with others, you'll need to push it to the remote repository:
 ```bash
 git push origin <tag-name>
 ```
