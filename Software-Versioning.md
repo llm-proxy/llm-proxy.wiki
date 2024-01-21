@@ -32,17 +32,19 @@ To create a release on GitHub:
 
 ## Semantic Versioning (SemVer)
 Since we are following Semantic Versioning, you can create Git tags with version numbers like "v1.0.0" and use GitHub Releases to document each release.
-    * GitHub provides a space for release notes and assets (such as binaries or installers) to be attached to each release.
+
+GitHub provides a space for release notes and assets (such as binaries or installers) to be attached to each release.
 
 ## Release Notes
-    * When creating a release on GitHub, it's a good practice to include release notes. This helps users and contributors understand what changes have been made in the release.
-    * Mention any breaking changes, new features, or bug fixes in the release notes.
+When creating a release on GitHub, it's a good practice to include release notes. This helps users and contributors understand what changes have been made in the release.
+
+Mention any breaking changes, new features, or bug fixes in the release notes.
 
 ## Branching
-    * You must have a stable branch (e.g., main or master) where the latest stable version is located, and feature branches for ongoing development. For our project, the branch named ‘Main’ is where you can find the latest stable version.
+You must have a stable branch (e.g., main or master) where the latest stable version is located, and feature branches for ongoing development. For our project, the branch named ‘Main’ is where you can find the latest stable version.
 
 ## GitHub Actions
-    * You can use GitHub Actions to automate the release process. For example, you can set up workflows to automatically create releases and update version numbers based on specific triggers, such as merged pull requests to the main branch.
+You can use GitHub Actions to automate the release process. For example, you can set up workflows to automatically create releases and update version numbers based on specific triggers, such as merged pull requests to the main branch.
 
 # General Step-by-Step Guide
 When you want to create a tag using the git tag command, it's generally a good practice to do it on a stable point in your codebase. This often means you would create a tag on a specific commit that represents a release or a stable version of your software.
