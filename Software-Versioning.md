@@ -11,7 +11,7 @@ To create a tag in Git, you can use the following command:
 git tag -a <tag-name> -m "Version 1.0.0"
 ```
 
-Replace `<tag-name>` with the name of your tag. For example, if your tag is named "v1.0.0," you would use git push origin v1.0.0.
+Replace `<tag-name>` with the name of your tag. For example, if your tag is named "v2.3.4," you would use `git tag -a v2.3.4 -m "Version 2.3.4"`.
 
 ## Releases on GitHub
 GitHub provides a Releases feature that allows you to package software releases and associate them with Git tags.
@@ -62,7 +62,7 @@ Please note: the stable branch for this repository is `main`
     - Before you create a tag, please make sure that the code is in a state that you want to release. All the features, bug fixes, and changes for the specific release should be included in the branch.
 
 3. **Identify the commit you want to tag.**
-    - Use git log or other Git commands to find the commit hash of the version you want to tag.
+    - Use `git log` or other Git commands to find the commit hash of the version you want to tag.
 
 4. **Create the tag.**
     - Once you are on the correct branch and have identified the commit, use the git tag command:
@@ -70,8 +70,8 @@ Please note: the stable branch for this repository is `main`
 git tag -a <tag-name> -m "Version 1.0.0" <commit-hash>
 ```
 
-Replace `<tag-name>` with the name of your tag. For example, if your tag is named "v1.0.0," you would use git push origin v1.0.0.
-Replace <commit-hash> with the actual commit hash.
+Replace `<tag-name>` with the name of your tag. For example, if your tag is named "v9.8.7," you would use `git tag -a v9.8.7 -m "Version 9.8.7" <commit-hash>`.
+Replace `<commit-hash>` with the actual commit hash.
 
 5. **Push the tag to the remote repository (if needed).**
     - If you want to share the tag with others, you'll need to push it to the remote repository:
@@ -79,4 +79,4 @@ Replace <commit-hash> with the actual commit hash.
 git push origin <tag-name>
 ```
 
-Replace `<tag-name>` with the name of your tag. For example, if your tag is named "v1.0.0," you would use git push origin v1.0.0.
+Replace `<tag-name>` with the name of your tag. For example, if your tag is named "v2.4.6," you would use git push origin v2.4.6.
