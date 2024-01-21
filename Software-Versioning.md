@@ -40,7 +40,7 @@ When creating a release on GitHub, it's a good practice to include release notes
 Mention any breaking changes, new features, or bug fixes in the release notes.
 
 ## Branching
-You must have a stable branch (e.g., main or master) where the latest stable version is located, and feature branches for ongoing development. For our project, the branch named ‘Main’ is where you can find the latest stable version.
+You must have a stable branch (e.g., main or master) where the latest stable version is located, and feature branches for ongoing development. For our project, the branch named *_main_* is where you can find the latest stable version.
 
 ## GitHub Actions
 You can use GitHub Actions to automate the release process. For example, you can set up workflows to automatically create releases and update version numbers based on specific triggers, such as merged pull requests to the main branch.
