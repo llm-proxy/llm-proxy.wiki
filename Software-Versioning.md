@@ -50,7 +50,7 @@ When you want to create a tag using the git tag command, it's generally a good p
 
 Here are the general steps you might follow:
 1. **Ensure you are on the branch where you want to tag a specific commit.**
-- If you are working with a versioned release (e.g., v1.0.0), it's common to have a stable branch (like main, master, or release branch) where you merge all the changes for a particular release.
+    - If you are working with a versioned release (e.g., v1.0.0), it's common to have a stable branch (like main, master, or release branch) where you merge all the changes for a particular release.
 - Before creating a tag, you should be on this stable branch. You can switch to the branch using:
 ```bash
 git checkout main
