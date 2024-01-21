@@ -8,7 +8,7 @@ Git allows you to tag specific points in your commit history as important. These
 
 To create a tag in Git, you can use the following command:
 ```bash
-git tag -a v1.0.0 -m "Version 1.0.0"
+git tag -a <tag-name> -m "Version 1.0.0"
 ```
 
 Replace `<tag-name>` with the name of your tag. For example, if your tag is named "v1.0.0," you would use git push origin v1.0.0.
