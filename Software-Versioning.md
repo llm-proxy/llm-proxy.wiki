@@ -57,7 +57,7 @@ Here are the general steps you might follow:
 git checkout main
 ```
 
-Replace main with the name of your stable branch.
+Please note: the stable branch for this repository is `main`
 
 2. Ensure the code is in a stable state.
     * Before you create a tag, please make sure that the code is in a state that you want to release. All the features, bug fixes, and changes for the specific release should be included in the branch.
