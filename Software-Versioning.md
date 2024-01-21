@@ -59,13 +59,13 @@ git checkout main
 
 Replace main with the name of your stable branch.
 
-1. Ensure the code is in a stable state.
+2. Ensure the code is in a stable state.
     * Before you create a tag, please make sure that the code is in a state that you want to release. All the features, bug fixes, and changes for the specific release should be included in the branch.
 
-1. Identify the commit you want to tag.
+3. Identify the commit you want to tag.
     * Use git log or other Git commands to find the commit hash of the version you want to tag.
 
-1. Create the tag.
+4. Create the tag.
     * Once you are on the correct branch and have identified the commit, use the git tag command:
 ```
 git tag -a <tag-name> -m "Version 1.0.0" <commit-hash>
@@ -74,7 +74,7 @@ git tag -a <tag-name> -m "Version 1.0.0" <commit-hash>
 Replace <tag-name> with the name of your tag. For example, if your tag is named "v1.0.0," you would use git push origin v1.0.0.
 Replace <commit-hash> with the actual commit hash.
 
-1. Push the tag to the remote repository (if needed).
+5. Push the tag to the remote repository (if needed).
     * If you want to share the tag with others, you'll need to push it to the remote repository:
 ```
 git push origin <tag-name>
