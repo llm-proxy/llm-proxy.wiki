@@ -57,6 +57,12 @@ Before you begin, ensure you have the following:
             ```
 
    - add the following code into your main.py
+            ```
+            functions-framework==3.*
+            proxyllm == 0.1.5
+            ```
+
+   - add the following code into your main.py
         ```
         from proxyllm.proxyllm import LLMProxy
         import json
@@ -65,6 +71,15 @@ Before you begin, ensure you have the following:
 
 
         def llmproxy_call(prompt):
+            """
+            Function to make a call to the proxyLLM service using the provided prompt.
+
+            Parameters:
+            - prompt: A JSON object containing the prompt to be passed to the proxyLLM service.
+
+            Returns:
+            - A dictionary containing the response, response model, and any errors from the proxyLLM service.
+            """
             with open("llmproxy.config.yml", "r") as config_file:
                 config_data = yaml.safe_load(config_file)
             if "proxy_configuration" in config_data:
@@ -78,7 +93,17 @@ Before you begin, ensure you have the following:
                 return {"response":output.response, "response_model":output.response_model, "error": output.errors}
             except Exception as e:
                 raise e 
+
         def function(request):
+            """
+            Entry point function for the Google Cloud Function.
+
+            Parameters:
+            - request: A Flask request object containing the HTTP request data.
+
+            Returns:
+            - A Flask response object with the JSON response and HTTP status code.
+            """
             prompt = request.get_json().get('prompt', None)
             if prompt is not None:
                 response = llmproxy_call(prompt)
