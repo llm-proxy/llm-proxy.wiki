@@ -48,7 +48,6 @@ Before you begin, ensure you have the following:
 6. **Create Your function:**
 
    - **Runtime:** Choose Python 3.11 as the runtime environment.
-   - **Entry Point:** Specify the function's entry point if necessary.
    - add the proxyLLM into your dependency
         - In requirements.txt make sure you have the following lines:
             ```
@@ -56,13 +55,9 @@ Before you begin, ensure you have the following:
             proxyllm == 0.1.5
             ```
 
-   - add the following code into your main.py
-            ```
-            functions-framework==3.*
-            proxyllm == 0.1.5
-            ```
+   - replace Entry point to llmproxy_call
 
-   - add the following code into your main.py
+   - replace the initial code to the following code into your main.py
         ```
         from proxyllm.proxyllm import LLMProxy
         import json
