@@ -24,7 +24,7 @@ follow the steps in this guide by Google to acquire permission for your calling 
 https://cloud.google.com/functions/docs/securing/authenticating?authuser=1#authenticating_function_to_function_calls
 
 ## Testing
-In the proxyLLM version 0.1.5, it is not possible to use Test Function prior to the deployment of your GCF due to insufficient memory space that the Test Function's terminal have by default.
+In the proxyLLM version 0.1.6, it is not possible to use Test Function prior to the deployment of your GCF due to insufficient memory space that the Test Function's terminal have by default.
 If you wish to test your GCF please do so through the Testing tab
 ![image](https://github.com/llm-proxy/llm-proxy/assets/79017770/06f73aa8-b1d9-4a99-b700-a26ff461a809)
 
@@ -78,8 +78,7 @@ then click RUN IN CLOUD SHELL and press enter once the terminal is up.
    - add the proxyLLM into your dependency
         - In requirements.txt make sure you have the following lines:
             ```
-            functions-framework==3.*
-            proxyllm == 0.1.5
+            proxyllm == 0.1.6
             ```
 
    - replace Entry point to llmproxy_call
@@ -135,73 +134,68 @@ then click RUN IN CLOUD SHELL and press enter once the terminal is up.
         ```
 5. **Create a new file called llmproxy.config.yml by clicking the plus sign**
     -add the following into the file:
-    ```
+```
     proxy_configuration:
     route_type: cost
 
     optional_configuration:
     timeout: 10 # Timeout for request to models
-    force_timeout: true # WARNING: This can cause additonal costs!
+    force_timeout: false # WARNING: This can cause additional costs!
 
     provider_settings:
     - provider: OpenAI
-        api_key_var: OPENAI_API_KEY # .env name for api key
-        max_output_tokens: 256
-        temperature: 0.1
-        models: # input names of models you want to use (see below for all models provided)
-        # Only models specified here will be added to routing pool
-        - gpt-3.5-turbo-instruct
-        - gpt-3.5-turbo-1106
+    api_key_var: OPENAI_API_KEY
+    max_output_tokens: 256
+    temperature: 0.1
+    models:
+        - gpt-4-0125-preview
+        - gpt-4-1106-preview
         - gpt-4
         - gpt-4-32k
+        - gpt-3.5-turbo-0125
 
     - provider: Llama2
-        api_key_var: HUGGING_FACE_API_KEY
-        max_output_tokens: 256
-        temperature: 0.1
-        models:
-        - Llama-2-7b-chat-hf
-        - Llama-2-7b-chat
-        - Llama-2-7b-hf
-        - Llama-2-7b
-        - Llama-2-13b-chat-hf
-        - Llama-2-13b-chat
+    api_key_var: HUGGING_FACE_API_KEY
+    max_output_tokens: 256
+    temperature: 0.1
+    models:
         - Llama-2-13b-hf
-        - Llama-2-13b
-        - Llama-2-70b-chat-hf
-        - Llama-2-70b-chat
+        - Llama-2-13b-chat-hf
         - Llama-2-70b-hf
-        - Llama-2-70b
+        - Llama-2-70b-chat-hf
 
     - provider: Cohere
-        api_key_var: COHERE_API_KEY
-        max_output_tokens: 256
-        temperature: 0.1
-        models:
+    api_key_var: COHERE_API_KEY
+    max_output_tokens: 256
+    temperature: 0.1
+    models:
+        - command-r
         - command
         - command-light
         - command-nightly
         - command-light-nightly
 
     - provider: Mistral
-        api_key_var: HUGGING_FACE_API_KEY
-        max_output_tokens: 256
-        temperature: 0.1
-        models:
-        - Mistral-7B-v0.1
-        - Mistral-7B-Instruct-v0.2
-        - Mistral-8x7B-Instruct-v0.1
+    api_key_var: HUGGING_FACE_API_KEY
+    max_output_tokens: 256
+    temperature: 0.1
+    models:
+        - mistral-7b-v0.1
+        - mistral-7b-instruct-v0.2
+        - mixtral-8x7b-instruct-v0.1
 
     - provider: VertexAI
-        temperature: 0.1
-        project_id_var: GOOGLE_PROJECT_ID
-        max_output_tokens: 256
-        models:
+    temperature: 0.1
+    project_id_var: GOOGLE_PROJECT_ID
+    max_output_tokens: 256
+    models:
         - text-bison
-        #       #Currently not working
-        # - chat-bison
+        - gemini-pro
+        #- chat-bison #Currently not working
 
-    ```
+
+```
+
 
 7. **Create application_default_credentials.json for Google LLM model (optional)**
     - obtain the authentication on google cloud console
