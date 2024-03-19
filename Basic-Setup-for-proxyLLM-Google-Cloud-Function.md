@@ -10,6 +10,20 @@ Before you begin, ensure you have the following:
 
 - Google Cloud account
 
+## Testing
+In the proxyLLM version 0.1.5, it is not possible to use Test Function prior to the deployment of your GCF due to insufficient memory space that the Test Function's terminal have by default.
+If you wish to test your GCF please do so through the Testing tab
+![image](https://github.com/llm-proxy/llm-proxy/assets/79017770/06f73aa8-b1d9-4a99-b700-a26ff461a809)
+
+and follow the format for your json input:
+```
+{
+    "prompt": "Your text here"
+}
+```
+then click RUN IN CLOUD SHELL and press enter once the terminal is up.
+
+![image](https://github.com/llm-proxy/llm-proxy/assets/79017770/52e30cba-8cf5-45b7-b7fb-ba915b23c717)
 
 ## Steps
 
