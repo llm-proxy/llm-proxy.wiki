@@ -136,62 +136,62 @@ then click RUN IN CLOUD SHELL and press enter once the terminal is up.
     -add the following into the file:
 ```
 proxy_configuration:
-route_type: cost
+  route_type: cost
 
 optional_configuration:
-timeout: 10 # Timeout for request to models
-force_timeout: false # WARNING: This can cause additional costs!
+  timeout: 10 # Timeout for request to models
+  force_timeout: false # WARNING: This can cause additional costs!
 
 provider_settings:
-- provider: OpenAI
-api_key_var: OPENAI_API_KEY
-max_output_tokens: 256
-temperature: 0.1
-models:
-    - gpt-4-0125-preview
-    - gpt-4-1106-preview
-    - gpt-4
-    - gpt-4-32k
-    - gpt-3.5-turbo-0125
+  - provider: OpenAI
+    api_key_var: OPENAI_API_KEY
+    max_output_tokens: 256
+    temperature: 0.1
+    models:
+      - gpt-4-0125-preview
+      - gpt-4-1106-preview
+      - gpt-4
+      - gpt-4-32k
+      - gpt-3.5-turbo-0125
 
-- provider: Llama2
-api_key_var: HUGGING_FACE_API_KEY
-max_output_tokens: 256
-temperature: 0.1
-models:
-    - Llama-2-13b-hf
-    - Llama-2-13b-chat-hf
-    - Llama-2-70b-hf
-    - Llama-2-70b-chat-hf
+  - provider: Llama2
+    api_key_var: HUGGING_FACE_API_KEY
+    max_output_tokens: 256
+    temperature: 0.1
+    models:
+      - Llama-2-13b-hf
+      - Llama-2-13b-chat-hf
+      - Llama-2-70b-hf
+      - Llama-2-70b-chat-hf
 
-- provider: Cohere
-api_key_var: COHERE_API_KEY
-max_output_tokens: 256
-temperature: 0.1
-models:
-    - command-r
-    - command
-    - command-light
-    - command-nightly
-    - command-light-nightly
+  - provider: Cohere
+    api_key_var: COHERE_API_KEY
+    max_output_tokens: 256
+    temperature: 0.1
+    models:
+      - command-r
+      - command
+      - command-light
+      - command-nightly
+      - command-light-nightly
 
-- provider: Mistral
-api_key_var: HUGGING_FACE_API_KEY
-max_output_tokens: 256
-temperature: 0.1
-models:
-    - mistral-7b-v0.1
-    - mistral-7b-instruct-v0.2
-    - mixtral-8x7b-instruct-v0.1
+  - provider: Mistral
+    api_key_var: HUGGING_FACE_API_KEY
+    max_output_tokens: 256
+    temperature: 0.1
+    models:
+      - mistral-7b-v0.1
+      - mistral-7b-instruct-v0.2
+      - mixtral-8x7b-instruct-v0.1
 
-- provider: VertexAI
-temperature: 0.1
-project_id_var: GOOGLE_PROJECT_ID
-max_output_tokens: 256
-models:
-    - text-bison
-    - gemini-pro
-    #- chat-bison #Currently not working
+  - provider: VertexAI
+    temperature: 0.1
+    project_id_var: GOOGLE_PROJECT_ID
+    max_output_tokens: 256
+    models:
+      - text-bison
+      - gemini-pro
+      #- chat-bison #Currently not working
 
 ```
 
