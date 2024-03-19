@@ -10,6 +10,19 @@ Before you begin, ensure you have the following:
 
 - Google Cloud account
 
+## Usage
+
+To use your GCF, you can simply sent HTTPS request using the link under the TRIGGER tab in your GCF. 
+
+However, you will need to acquire permission either through temporally generated TOKEN obtain from entering the following code into your cloud shell terminal:
+```
+gcloud auth print-identity-token
+```
+or
+follow the steps in this guide by Google to acquire permission for your calling service:
+
+https://cloud.google.com/functions/docs/securing/authenticating?authuser=1#authenticating_function_to_function_calls
+
 ## Testing
 In the proxyLLM version 0.1.5, it is not possible to use Test Function prior to the deployment of your GCF due to insufficient memory space that the Test Function's terminal have by default.
 If you wish to test your GCF please do so through the Testing tab
