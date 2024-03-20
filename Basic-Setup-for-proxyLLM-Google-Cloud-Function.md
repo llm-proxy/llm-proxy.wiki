@@ -26,7 +26,7 @@ https://cloud.google.com/functions/docs/securing/authenticating?authuser=1#authe
 ## Testing
 In the proxyLLM version 0.1.6, it is not possible to use Test Function prior to the deployment of your GCF due to insufficient memory space that the Test Function's terminal have by default.
 If you wish to test your GCF please do so through the Testing tab
-![image](https://github.com/llm-proxy/llm-proxy/assets/79017770/06f73aa8-b1d9-4a99-b700-a26ff461a809)
+![GCF_demo](https://github.com/llm-proxy/llm-proxy/assets/79017770/0ca3bfe9-15fd-4f4e-906d-ffb319b51a68)
 
 and follow the format for your json input:
 ```
